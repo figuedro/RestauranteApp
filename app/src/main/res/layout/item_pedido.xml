@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="8dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@android:color/white"
+    android:layout_marginBottom="8dp"
+    android:elevation="2dp">
+
+    <TextView
+        android:id="@+id/txtNome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textStyle="bold"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/txtStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textStyle="bold"
+        android:textSize="16sp" />
+
+    <!-- O RadioGroup agora vai seguir a ordem no layout vertical -->
+    <RadioGroup
+        android:id="@+id/rg_status"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:orientation="vertical">
+
+        <RadioButton
+            android:id="@+id/rb_pendente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pendente" />
+
+        <RadioButton
+            android:id="@+id/rb_em_preparo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Em preparo" />
+
+        <RadioButton
+            android:id="@+id/rb_pronto_entrega"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pronto para entrega" />
+
+        <RadioButton
+            android:id="@+id/rb_entregue"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Entregue" />
+    </RadioGroup>
+
+</LinearLayout>

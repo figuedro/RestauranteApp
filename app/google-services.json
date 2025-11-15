@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "765201524778",
+    "project_id": "restauranteapp-1d4b6",
+    "storage_bucket": "restauranteapp-1d4b6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:765201524778:android:ef39d21475310d06307b53",
+        "android_client_info": {
+          "package_name": "br.unisanta.restauranteapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCSxhSioUm2ikXocjE8yQIq0ukYtBNnLhA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
